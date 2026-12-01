@@ -5,8 +5,8 @@ window.DEALS = {
  "shops": {
   "bigbang": {
    "name": "Big Bang",
-   "url": "https://www.bigbang.ba/black-friday/",
-   "promoEnds": "2026-11-30"
+   "url": "https://www.bigbang.ba/",
+   "promoEnds": null
   },
   "ekupi": {
    "name": "eKupi",
@@ -16,7 +16,7 @@ window.DEALS = {
   "domod": {
    "name": "Domod",
    "url": "https://domod.ba/",
-   "promoEnds": "2026-11-19"
+   "promoEnds": null
   },
   "imtec": {
    "name": "Imtec",
@@ -26,7 +26,7 @@ window.DEALS = {
   "bingo": {
    "name": "Bingo (BingoShop)",
    "url": "https://bingoshop.ba/",
-   "promoEnds": "2026-11-22"
+   "promoEnds": null
   },
   "dm": {
    "name": "dm",
@@ -45,7 +45,7 @@ window.DEALS = {
   },
   "ananas": {
    "name": "Ananas",
-   "url": "https://ananas.ba/promo/crni-petak",
+   "url": "https://ananas.ba/akcija",
    "promoEnds": null
   },
   "neptun": {
@@ -56,12 +56,12 @@ window.DEALS = {
   "mungos": {
    "name": "Mungos",
    "url": "https://mungos.ba/",
-   "promoEnds": "2026-11-30"
+   "promoEnds": null
   },
   "svex": {
    "name": "Svex",
-   "url": "https://svex.ba/black-friday",
-   "promoEnds": "2026-11-30"
+   "url": "https://svex.ba/",
+   "promoEnds": null
   },
   "nabava_hr": {
    "name": "Nabava.net (HR)",
@@ -5988,6 +5988,10 @@ window.DEALS = {
   {
    "t": "2026-12-01T14:30:50Z",
    "msg": "Osvježeno: 405 akcija iz 9 prodavnica (Procomp akcije zadržane iz prethodnog očitanja; Svex akcije završile 30.11.); robotski usisivači – 150 modela, 556 ponuda. iPhone 17 Pro 256 GB: najniže 2.150,00 KM (Svex, AS MOBITEL – mali prodavač) – bez promjene. Pojeftinjenja iPhone 17 Pro 256 GB po prodavnici: Mungos 2.299,00 KM (prije 2.613,10, −314,10); Procomp 2.766,00 KM (prije 2.788,00, −22,00); eKupi 2.799,90 KM (prije 2.899,90, −100,00) (Mungos: GlobalTechShop – mali prodavač). Nove najniže cijene: iPhone 18 Pro 256 GB: nova najniža cijena 2.599,00 KM (Mungos, MobiFonShop), prije najniže 2.650,00 KM. iPhone 17 Pro Max: 2.299,00 KM (Mungos); iPhone 18 Pro: 2.599,00 KM (Mungos). PS5 Slim (disk): 1.450,00 KM (Svex); PS5 Slim Digital: 1.299,00 KM (Svex); PS5 Pro: 1.799,00 KM (Mungos). Ananas trenutno nema PS5 konzola na stanju; Big Bang PS5 paket s UFC 5 nije na zalihi. Najjeftiniji robotski usisivač: Floria ZLN1948 149,90 KM (Ananas). Nove najniže cijene robotskih usisivača (2+ prodavnice, ukupno 14): Xiaomi Robot Vacuum S40C: 245,00 KM (Svex), prije najniže 249,90; Xiaomi Robot Vacuum S40: 299,00 KM (Svex), prije najniže 301,75; MOVA E20S Pro: 299,90 KM (Big Bang), prije najniže 369,45; Xiaomi Robot Vacuum S20: 295,00 KM (Svex), prije najniže 379,00; Rowenta RR7375WH: 454,00 KM (Mungos), prije najniže 496,90; Rowenta X-Plorer Serie 50 RR7387WH: 428,90 KM (eKupi), prije najniže 469,90; Roborock Q5 Pro: 599,00 KM (Svex), prije najniže 609,00; Roborock QR798 sa stanicom: 899,90 KM (Svex), prije najniže 999,90; Dyson 360 Vis Nav / R1 Nurovi: 1.149,90 KM (Mungos), prije najniže 1.205,90; MOVA S70 Pro Roller: 1.399,90 KM (Big Bang), prije najniže 1.660,50; Bosch Spotless Max Cam BCRDW3BX: 1.399,90 KM (Mungos), prije najniže 1.699,15; Xiaomi Robot Vacuum 6 Max: 1.789,00 KM (Svex), prije najniže 1.799,10; Roborock Saros Z70: 2.999,00 KM (Svex), prije najniže 3.569,90; Electrolux 800 ER81UW3SW: 1.289,00 KM (Mungos), prije najniže 1.339,00. eKupi Cyber Week akcija traje do 07.12. Nabava.net HR: iPhone 17 Pro od 1.180,00 €, 17 Pro Max od 1.187,00 €, 18 Pro od 1.354,00 €."
+  },
+  {
+   "t": "2026-12-01T14:32:15Z",
+   "msg": "Black Friday završio: uklonjeni istekli rokovi akcija (Big Bang, Domod, Bingo (BingoShop), Mungos, Svex); aktivna je samo eKupi Cyber Week akcija do 07.12. Cijene praćenih artikala nakon Black Fridaya (poređenje očitanja od 23.11. i današnjeg od 14:30 UTC): najniže BiH cijene nisu porasle ni za jedan artikal (iPhone 17 Pro 2.150 KM, 17 Pro Max 2.299 KM, PS5 Slim disk 1.450 KM, Digital 1.299 KM, Pro 1.799 KM, OneBlade QP6542 109,90 / QP6552 139,00 / QP6652 189,90 KM). Poskupljenja po prodavnicama: Procomp PS5 Slim E + CoD BO7 1.899,00 KM (prije 1.717,00, +182,00); Mungos Tehnomag OneBlade QP6542 139,90 KM (prije 129,90, +10,00) i QP6652 219,90 KM (prije 199,90, +20,00); Mungos Megatron OneBlade 360 Face 89,90 KM (prije 79,00, +10,90). Najjeftinija ponuda iPhone 17 Pro na Ananasu sada 2.599,00 KM (prije 2.541,90 – Megatronove ponude rasprodate), a 17 Pro Max na eKupiju 3.159,90 KM (prije 2.999,90 – Cosmic Orange 256 GB više nije u ponudi). Nestalo iz ponude: PS5 kod Ananasa, Imteca (paket s CoD) i Big Banga (UFC 5 paket nije na zalihi), iPhone 18 Pro kod fonTELe; Procomp OneBlade QP6542/QP6652/360 Face nema na stanju."
   }
  ],
  "noShop": [
