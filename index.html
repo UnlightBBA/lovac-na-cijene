@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lovac na cijene · Black Friday BiH</title>
+<title>Lovac na cijene · akcije BiH</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
@@ -100,7 +100,7 @@
     </div>
     <div>
       <button class="themebtn" id="themebtn" type="button"></button>
-      <div class="sub" style="margin:0 0 6px">Do Black Fridaya (27.11.)</div>
+      <div class="sub" style="margin:0 0 6px" id="countlabel">Aktivne akcije</div>
       <div class="count" id="countdown"></div>
     </div>
   </header>
@@ -178,7 +178,14 @@
   function tick(){
     const ms = new Date(D.blackFriday+'T00:00:00+01:00') - new Date();
     const c = $('#countdown'); c.innerHTML='';
-    if(ms<=0){ c.append(el('div',{},el('b',{text:'DANAS'}),el('small',{text:'je Black Friday'}))); return; }
+    if(ms<=0){
+      const today=new Date(); today.setHours(0,0,0,0);
+      const act=Object.values(D.shops).filter(s=>s.promoEnds && new Date(s.promoEnds+'T23:59:59')>=today).sort((a,b)=>a.promoEnds.localeCompare(b.promoEnds));
+      $('#countlabel').textContent = act.length ? 'Aktivne akcije – traju do' : 'Trenutno nema akcija s poznatim rokom';
+      act.forEach(s=>{ const d=new Date(s.promoEnds); c.append(el('div',{},el('b',{text:d.getDate()+'.'+(d.getMonth()+1)+'.'}),el('small',{text:s.name}))); });
+      return;
+    }
+    $('#countlabel').textContent = 'Do Black Fridaya';
     const d=Math.floor(ms/864e5), h=Math.floor(ms/36e5)%24, m=Math.floor(ms/6e4)%60;
     [[d,'dana'],[h,'sati'],[m,'min']].forEach(([v,l])=>c.append(el('div',{},el('b',{text:String(v).padStart(2,'0')}),el('small',{text:l}))));
   }
